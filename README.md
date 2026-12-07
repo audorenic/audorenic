@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hi, I'm Audrey 👋
 
-<!--
-**audorenic/audorenic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an SIUE Mass Communications student with a media production focus.
 
-Here are some ideas to get you started:
+## About Me
+- Studying Mass Communications at Southern Illinois University Edwardsville
+- Sports Editor for The Alestle
+- Sideline Reporter for SIUE Club Hockey
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## My Current Projects
+- MC 451: V2V Hub (Research Methods)
+- Learning Git and GitHub
+- Building data analysis skills
+
+## Let's Connect
+- 📧 Email: aorenic@siue.edu
+- 🌐 Website: https://sites.google.com/view/audreyorenic
+
+## Languages & Tools
+- Python
+- R
+- Git & GitHub
+- VS Code (editor and course workspace)
+
+---
+_Last updated: December 2026_
